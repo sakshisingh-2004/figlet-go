@@ -1,0 +1,11 @@
+# Keep local authoring material out of git and the published task package.
+# NOTE: screenshot/ is deliberately NOT ignored here so reward screenshots can
+# be pushed with figlet-go; .harborignore keeps them out of Harbor uploads.
+cheat/
+jobs/
+.git/
+*.exe
+__pycache__/
+*.pyc
+.DS_Store
+dist.tar.gz
